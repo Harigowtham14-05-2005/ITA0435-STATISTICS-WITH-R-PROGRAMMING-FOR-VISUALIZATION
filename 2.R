@@ -1,0 +1,5 @@
+vec <- c(1,2,3)
+mat <- matrix(1:4, nrow=2)
+df <- data.frame(Name=c("A","B"), Age=c(20,21))
+my_list <- list(vec, mat, df)
+str(my_list)
